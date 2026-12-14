@@ -25,9 +25,9 @@ anime-manga-art-direction/
 
 ## Cách cài đặt & sử dụng
 
-### 1. Cài từ GitHub (sau khi push lên repo của bạn)
+### 1. Cài từ GitHub
 ```bash
-npx skills add <username>/<repo-name>
+npx skills add Vumb-VibeCoder/anime-manga-art-direction
 ```
 
 ### 2. Dùng trực tiếp trong dự án (Antigravity / Claude Code / Codex / Cursor)
@@ -35,12 +35,6 @@ Copy thư mục `skills/anime-manga-art-direction` vào thư mục skills của 
 - Antigravity: `.agents/skills/anime-manga-art-direction/`
 - Claude Code: `.claude/skills/anime-manga-art-direction/`
 
-### 3. Push lên GitHub
-```bash
-git init
-git add .
-git commit -m "Add anime-manga-art-direction skill"
-git branch -M main
-git remote add origin https://github.com/<username>/<repo-name>.git
-git push -u origin main
-```
+## License
+
+ASA License — xem chi tiết trong [LICENSE](./LICENSE).
