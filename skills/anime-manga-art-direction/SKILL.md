@@ -13,8 +13,9 @@ AI image generators default to either hyper-polished plastic illustrations or he
 
 Apply these 6 rules on every generation:
 
-### 1. Japanese Manga Linework & Subtle Human Imperfection (Fix "Plastic" & "Heavy Cross-Hatching")
-- **Separate primary and secondary lines**: use crisp, decisive, fine-to-medium G-pen/maru-pen lines for characters (thick on shadow/foreground contours, thin/tapering on lit edges), and much lighter or omitted lines for secondary elements.
+### 1. Japanese Manga Linework, Hard Edges & Depth Hierarchy (Fix "AI Halo" & "Uniform Lines")
+- **Enforce depth-based line weight hierarchy**: foreground character outer contours must be noticeably bolder (2–3× thicker G-pen ink) than inner clothing folds (medium-thin tapering ink) and background architecture like desks, chalkboards, or windows (ultra-thin hairline maru-pen ink or omitted).
+- **Hard binary ink edges — ZERO AI Halo / Glow Bleed**: real G-pen ink on paper has razor-sharp binary edges. Never allow a soft white glow, airbrush mist, or feathered gradient halo around shoulders, bags, or hair to separate the character from the background. Separate foreground from background using **line weight contrast** or clean unshaded white space—never soft blur.
 - **Keep human stray strokes subtle, NOT noisy**: allow tiny pen overshoots at corners, slight natural hand wobble, or small open contour gaps—never cover walls, floors, or uniforms in dense Western-style cross-hatching or messy pencil scribbles.
 - **Prioritize generous pure white space**: real Japanese manga breathes. Leave clean white areas and drop unnecessary backgrounds completely on emotional or comedic reaction panels so characters pop immediately.
 - **Ban plastic/airbrushed shine**: avoid glossy, hyper-reflective skin, hair, and fabric unless explicitly wet, metallic, or latex.
@@ -30,26 +31,26 @@ Real mangaka never render every panel at 100% detail. Allocate detail strictly b
 - **Standard Action / Dialogue Panel (Medium Detail)**: clean character silhouettes and only the essential background landmarks needed to orient the reader.
 - **Breather / Comedic / Distant Panel (Low Detail — Deliberately Simplified)**: drop background clutter to pure white or simple effect lines, reduce clothing folds to clean shapes, and allow simplified or lightly chibi/caricatured facial expressions to control pacing and humor. Never cram wood grain, every chair leg, and every shirt wrinkle into minor or distant panels.
 
-### 4. Imperfect Proportions, Eyes & Micro-Details (Fix "Too Perfect / Vacant / Melted")
+### 4. Imperfect Proportions, Committed Gaze & Micro-Details (Fix "Wax Face / Vacant / Melted")
 - **Keep body proportions slightly off-perfect**: avoid idealized, symmetrical, mannequin-like AI bodies. Give characters subtle, believable human quirks—slightly uneven shoulders or posture, relaxed slouching, subtle facial asymmetry, or expressive gestural exaggeration that favors energy over textbook perfection.
-- **Intentional expression over symmetry**: describe *where* the character is looking and the micro-emotion (`eyes narrowed in suspicion, glancing sideways at the door`) rather than generic tags like `detailed eyes, masterpiece`.
+- **Lock an explicit gaze vector & facial commitment**: never let a character stare blankly into mid-air with a wax-like face. Always state the exact physical target of their eyes (`eyes focused directly into the hallway ahead` or `head turned back glancing at the empty desks`) plus a concrete micro-expression (`slightly knitted brow`, `parted lips mid-sigh`, `tensed jaw`).
 - **Keep catchlights consistent**: both eyes must share the same light direction and matching catchlight logic.
 - **Simplify small accessories**: avoid prompting complex filigree, intricate lace, tiny text, or crowded jewelry that melts into artifacts.
 
 ### 5. Asymmetric Panel Layout & Visual Storytelling (Fix "Equal-Sized Stacked Boxes")
-- **Never stack equal-sized rectangular panels**: vary panel sizes and shapes to control reading rhythm—e.g., one dominant hero panel (~40–50% of the page), a smaller breather/transition panel, and asymmetric split reaction panels. See [manga-page-layout.md](references/manga-page-layout.md).
+- **Never stack equal-sized rectangular panels**: vary panel sizes and shapes (including subtle dynamic slants, tight insert shots, and asymmetric splits) to control reading rhythm—e.g., one dominant hero panel (~40–50% of the page), a smaller breather/insert panel, and asymmetric split reaction panels. See [manga-page-layout.md](references/manga-page-layout.md).
 - **Prompt a verb, not a pose**: every panel must capture a *moment mid-action* (turning away, wiping a tear, flinching, reaching) rather than a character standing still facing the camera.
 - **Allow border-breaking energy**: on high-impact or comedic beats, let speech bubbles, bold hand-drawn SFX (`HUH!?!`, `SOB`, `FWIP`), or part of a character's silhouette overlap/break the panel border.
 - **Direct the camera & leave lettering room**: specify shot type (`wide establishing`, `tight reaction close-up`, `asymmetric split`), keep `eye level` consistent within a scene, and leave open white space for speech bubbles (or letter text in post-production so typography is crisp and bubble tails point to the active speaker with mouth open).
 
-### 6. Strict 3D Spatial & Physical Cause-and-Effect Continuity (Fix "Teleportation & Architecture Mutation")
+### 6. Strict 3D Spatial, Mechanical & Handedness Continuity (Fix "Teleportation & Broken Physics")
 Before generating any 2+ panel sequence, write and lock a **Scene Anchor Block** (detailed template in [manga-page-layout.md](references/manga-page-layout.md)):
 1. **Character Anchor**: fixed silhouette, hair shape, outfit, and reference image(s).
 2. **Style Anchor**: one locked style string copied verbatim into every panel prompt.
-3. **3D Blocking & Cause-and-Effect Anchor**:
-   - Explicitly track **which side of every boundary** (inside vs. outside a door, left vs. right of a table) each character occupies in Panel 1, Panel 2, Panel 3. A character standing *inside* a room opening a door cannot teleport to walking *in from the hallway* in the next panel.
-   - Respect the **180-degree rule** and keep desk/furniture orientation consistent with the camera angle.
-   - **Lock exact architectural props**: specify exact structure (e.g., `two-panel opaque wooden sliding classroom door, no glass partition`) so doors, windows, and walls never mutate between panels.
+3. **3D Blocking, Mechanical Physics & Handedness Anchor**:
+   - **Boundary & 180-degree lock**: explicitly track which side of every boundary (inside vs. outside a door, left vs. right of a table) each character occupies across panels. A character standing *inside* a room opening a door cannot teleport to walking *in from the hallway* in the next panel.
+   - **Handedness lock**: explicitly state which hand (`LEFT hand` vs. `RIGHT hand`) performs an action across the wide shot, insert close-up, and follow-up panel—never let a left hand swap into a right hand in a close-up insert.
+   - **Mechanical prop physics lock**: explicitly describe how moving objects operate mechanically and lock their exact structure (e.g., `two-panel opaque wooden sliding door that stays flat inside its wall track and slides straight sideways—NEVER swings outward on hinges, NEVER folds; the recessed handle moves WITH the sliding door panel`).
 
 ---
 
