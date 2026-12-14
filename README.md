@@ -4,11 +4,11 @@ A standard `SKILL.md` **Agent Skill** that guides AI agents when writing image p
 
 ## What AI Tells Does It Fix?
 
-1. **AI halo bleed, plastic shine & uniform line weight:** Enforces razor-sharp binary G-pen ink edges (zero soft glow/airbrush halo around characters), clear foreground-vs-background line weight hierarchy, subtle pen overshoots, and generous pure white space—eliminating both sterile plastic shine and heavy Western cross-hatching.
-2. **Mechanical black-dot screentones & broken lighting:** Uses clean, flat fine halftone screentone selectively for hair, dark garments, and cast shadows, eliminates muddy grey gradients, and locks a single directional light source.
-3. **Over-rendering ("detail spam"):** Applies **Detail Budgeting & Intentional Simplification**—investing high detail in emotional hero panels while deliberately stripping backgrounds to pure white and simplifying distant/comedic/breather panels.
+1. **Mechanical linear ink, AI halo bleed & uniform line weight:** Replaces sterile CAD-smooth curves and airbrushed halos with expressive non-linear hand-inked G-pen flicks, tiny open contour gaps, razor-sharp binary edges, foreground-vs-background line weight contrast, and generous pure white space.
+2. **Smooth gradient screentone & muddy shading:** Enforces flat, visible dot-grid halftone sheets with hard-cut edges on clothes, solid black (`beta`) shadow wedges, and pure white or solid black hair—banning smooth digital grey gradients and dense Western cross-hatching.
+3. **Over-rendering & rigid realism:** Applies **Detail Budgeting & Emotional Deformation**—high detail on hero beats, pure white backgrounds and expressive chibi/deadpan deformation on comedic/breather beats, plus natural elbow-crease V-folds and wrist articulation on bent/tugging arms.
 4. **Too-perfect mannequin anatomy, wax-figure stare & melted micro-details:** Encourages slightly off-perfect human body proportions, locks an explicit physical gaze vector and facial micro-expression, aligns eye catchlights, and simplifies complex props prone to melting.
-5. **Equal-sized stacked boxes instead of manga storytelling:** Replaces uniform stacked rectangles with **asymmetric panel layouts** (dominant hero panel, insert/breather panel, dynamic slants, split reactions), active mid-motion beats, and border-breaking speech bubbles/SFX.
+5. **Characters overflowing panel borders & equal-sized stacked boxes:** Enforces **strict character clipping inside crisp black panel borders** (only speech bubbles and SFX may overlap borders) alongside asymmetric panel layouts and mid-action verbs.
 6. **3D teleportation, handedness swaps & broken mechanical physics:** Enforces a **3D Blocking, Handedness & Mechanics Lock** (consistent left/right hand across wide shots and close-up inserts, physically accurate sliding-door tracks that never morph into hinged doors, 180-degree rule, and locked room architecture).
 
 ## Repository Structure

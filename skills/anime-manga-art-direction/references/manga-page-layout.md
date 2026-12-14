@@ -37,17 +37,26 @@ BLOCKING, HANDEDNESS & CAUSE-AND-EFFECT:
   - **Top (~45–50% page height)**: Large hero panel with tight emotional close-up, radial speed lines or screentone mood gradient, high detail.
   - **Middle (~20% page height)**: Smaller horizontal or inset breather panel—simplified/minimal drawing, clean white background, exposition or beat pause.
   - **Bottom (~30–35% page height)**: Asymmetric vertical split (e.g., 35% left shock reaction / 65% right two-character awkward reaction), with backgrounds dropped to pure white.
-- **Border-Breaking Energy**:
-  - Let emphatic speech bubbles, jagged shock bubbles, and bold hand-lettered SFX (`HUH!?!`, `SOB`, `FWIP`) overlap panel borders and gutters so motion and sound feel alive.
+- **Strict Panel Clipping vs. Selective Border-Breaking**:
+  - **Characters stay strictly clipped inside crisp black panel borders** by default—never let heads, arms, or shoulders randomly spill out of panel boxes. (Only an intentional full-bleed hero panel may bleed to the outer page edge.)
+  - **Only speech bubbles and bold hand-lettered SFX** (`HUH!?!`, `SOB`, `FWIP`) may overlap panel borders and gutters to carry sound and comedic energy across the page.
 
 ---
 
-## 3. Detail Budgeting Matrix (Intentional Simplification)
+## 3. Detail Budgeting & Emotional Deformation Matrix
 
-Real mangaka control reader focus by deciding what **NOT** to draw:
+Real mangaka control reader focus by deciding what **NOT** to draw and letting art style flex with emotion:
 
-| Panel Role | Linework & Face Detail | Background Treatment | Screentone / White Space |
+| Panel Role | Linework, Face & Joint Detail | Background Treatment | Screentone / White Space |
 | :--- | :--- | :--- | :--- |
-| **Hero / Serious Beat** | High detail: individual hair strands, tear highlights, blush, crisp variable ink | Focus lines, radial speed lines, or atmospheric tone | High contrast: selective fine screentone + clean white focal highlights |
-| **Standard Story Beat** | Medium detail: clean silhouette, essential folds only | Minimal key architectural landmarks (1–2 anchors) | Balanced: generous pure white space, flat halftone on dark clothes/hair |
-| **Breather / Comedy / Distant** | Low detail: simplified shapes, minimal facial strokes or chibi-leaning expression | **Omit background completely** (pure white or 2–3 simple effect lines) | Mostly pure white—never cram wood grain, chair legs, or wrinkle noise |
+| **Hero / Serious Beat** | High detail: tapered hand-flicked hair strands with tiny open gaps, watery tear highlights, delicate diagonal blush hatching, sharp elbow/collar V-folds | Radial speed lines or atmospheric tone | High contrast: hard-cut flat dot screentone + pure solid black shadow wedges (`beta`) + crisp white highlights |
+| **Standard Story Beat** | Medium detail: clean non-linear ink silhouette, natural joint/sleeve tension folds only where fabric pulls | Minimal key architectural landmarks (1–2 anchors) | Balanced: generous pure white space, flat visible dot-grid halftone on dark clothes, pure white light hair |
+| **Breather / Comedy / Distant** | Low detail & elastic deformation: wobbly/shaky ink on panic, simplified deadpan dot/`T T` eyes or chibi-leaning faces, small handwritten margin asides | **Omit background completely** (pure white or simple dot/effect backdrop) | Mostly pure white—never cram wood grain, chair legs, smooth grey gradients, or wrinkle noise |
+
+---
+
+## 4. Human Manga Micro-Craft Signatures (Anti-Mechanical Look)
+- **Non-linear wrist-flick ink**: lines taper to razor needle points and break slightly at hair/collar intersections instead of forming closed, mathematically smooth vector loops.
+- **Hard-cut 1-bit halftone sheets**: sweaters, blazers, and ribbons use flat, visible dot-grid screentone with sharp cut edges—zero smooth gradient shading on clothing or hair.
+- **Pure white or solid black (`beta`) hair**: light hair is left pure white with crisp black ink lines; dark hair is filled solid black with sharp hand-drawn white highlight streaks.
+- **Articulated joints & fabric tension**: bent elbows and tugging hands show 2–3 sharp converging V-folds on the inner crease, taut outer sleeves, and natural wrist-to-cuff gaps.
