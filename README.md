@@ -13,7 +13,7 @@ A standard `SKILL.md` **Agent Skill** that guides AI agents when writing image p
 ## Repository Structure
 
 ```text
-anime-manga-art-direction/
+Anime-Art-Skill/
 ├── LICENSE
 ├── README.md
 └── skills/
@@ -28,7 +28,7 @@ anime-manga-art-direction/
 
 ### 1. Install from GitHub
 ```bash
-npx skills add Vumb-VibeCoder/anime-manga-art-direction
+npx skills add Vumb-VibeCoder/Anime-Art-Skill
 ```
 
 ### 2. Use directly in your project (Antigravity / Claude Code / Codex / Cursor)
