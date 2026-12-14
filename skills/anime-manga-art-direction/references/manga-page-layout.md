@@ -29,34 +29,52 @@ BLOCKING, HANDEDNESS & CAUSE-AND-EFFECT:
 
 ---
 
-## 2. Asymmetric Panel Layout & Pacing Patterns
+## 2. Asymmetric Page Layouts, Extreme Headroom & Clipping Rules
 
-**Ban uniform stacked rectangles** (e.g., 3 identical horizontal strips). Use asymmetric proportions to guide the reader's eye and control emotional tempo:
+**Ban uniform stacked rectangles** (e.g., 3 identical horizontal strips). Choose from proven serialized Japanese manga page rhythms:
 
-- **Emotional Climax + Breather + Split Reaction** *(classic rom-com / drama page)*:
-  - **Top (~45–50% page height)**: Large hero panel with tight emotional close-up, radial speed lines or screentone mood gradient, high detail.
-  - **Middle (~20% page height)**: Smaller horizontal or inset breather panel—simplified/minimal drawing, clean white background, exposition or beat pause.
-  - **Bottom (~30–35% page height)**: Asymmetric vertical split (e.g., 35% left shock reaction / 65% right two-character awkward reaction), with backgrounds dropped to pure white.
-- **Strict Panel Clipping vs. Selective Border-Breaking**:
-  - **Characters stay strictly clipped inside crisp black panel borders** by default—never let heads, arms, or shoulders randomly spill out of panel boxes. (Only an intentional full-bleed hero panel may bleed to the outer page edge.)
-  - **Only speech bubbles and bold hand-lettered SFX** (`HUH!?!`, `SOB`, `FWIP`) may overlap panel borders and gutters to carry sound and comedic energy across the page.
+- **Pattern A — Tonal Whiplash (Comedy → Sudden Heartbeat Beat)**:
+  - **Top (~25%)**: Wide open panel with tiny simplified/chibi figures in bottom 40% and huge light-tone headroom holding dialogue.
+  - **Middle (~30%)**: Two asymmetric comedic panic panels (`> <` eyes, wobbly lines, blank/simple background).
+  - **Bottom (~45%)**: Two tall high-detail emotional close-ups (soft warm expression, delicate eyelashes and hair strands) that land quietly after the comedy.
+- **Pattern B — Borderless Hero Cutout + Framed Beats**:
+  - **Small framed panels** cleanly clipped inside crisp black borders establish the beat or silent pause.
+  - **One Borderless Cutout Hero** (no panel box at all) floats cleanly on pure white space with soft floating breath puffs or light particles, overlapping a corner of a smaller framed panel for emotional intimacy.
+- **Pattern C — Vertical Silence / High-Headroom Panels**:
+  - In quiet, awkward, or nostalgic beats, place standing figures in the **bottom 30–40%** of tall vertical panels; leave the **upper 60–70% pure white** or faint atmospheric snow/dots holding sparse narration or silent ellipses (`......`).
+
+### Panel Clipping & Border-Breaking Rules
+- **Framed Panels (default)**: Characters, heads, limbs, and clothes stay **strictly clipped inside crisp black panel borders**—never randomly spilling out of boxes.
+- **Borderless Cutouts**: Only use an unframed cutout intentionally for a single hero emotional peak floating in pure white space.
+- **Speech Bubbles & SFX**: Bold hand-lettered SFX (`HUH!?!`, `FWIP`, `SOB`) and emphatic bubbles may overlap panel borders and gutters.
 
 ---
 
-## 3. Detail Budgeting & Emotional Deformation Matrix
+## 3. Speech Bubble Shape Language
 
-Real mangaka control reader focus by deciding what **NOT** to draw and letting art style flex with emotion:
+Never use one generic oval for every line of dialogue:
+- **Normal speech**: tall, clean vertical oval with thin uniform border.
+- **Shouting / Shock**: jagged spiky burst or thick angled polygon.
+- **Pause / Hesitation**: linked twin vertical ovals (`......` → `.........?`).
+- **Narration / Internal monologue**: crisp thin rectangular box (can float semi-transparently over a borderless hero panel).
+- **Quiet mumble / Aside**: tiny borderless handwritten text (`Again?`, `Haaa...`, `fufu`, `drip`) floating freely in open white space.
 
-| Panel Role | Linework, Face & Joint Detail | Background Treatment | Screentone / White Space |
+---
+
+## 4. Detail Budgeting, Crowd Falloff & Emotional Deformation Matrix
+
+| Panel / Subject Role | Linework, Face & Joint Detail | Background Treatment | Screentone / White Space |
 | :--- | :--- | :--- | :--- |
-| **Hero / Serious Beat** | High detail: tapered hand-flicked hair strands with tiny open gaps, watery tear highlights, delicate diagonal blush hatching, sharp elbow/collar V-folds | Radial speed lines or atmospheric tone | High contrast: hard-cut flat dot screentone + pure solid black shadow wedges (`beta`) + crisp white highlights |
-| **Standard Story Beat** | Medium detail: clean non-linear ink silhouette, natural joint/sleeve tension folds only where fabric pulls | Minimal key architectural landmarks (1–2 anchors) | Balanced: generous pure white space, flat visible dot-grid halftone on dark clothes, pure white light hair |
-| **Breather / Comedy / Distant** | Low detail & elastic deformation: wobbly/shaky ink on panic, simplified deadpan dot/`T T` eyes or chibi-leaning faces, small handwritten margin asides | **Omit background completely** (pure white or simple dot/effect backdrop) | Mostly pure white—never cram wood grain, chair legs, smooth grey gradients, or wrinkle noise |
+| **Hero / Serious Beat** | High detail: tapered hand-flicked hair strands with tiny open gaps, delicate eyelashes, watery tear highlights, diagonal blush hatching, sharp elbow/collar V-folds | Radial speed lines, subtle floating particles, or pure white | Hard-cut flat dot screentone + pure solid black shadow wedges (`beta`) + crisp white highlights |
+| **Standard Story Beat** | Medium detail: clean non-linear ink silhouette, natural joint/sleeve tension folds only where fabric pulls | Minimal key architectural landmarks (1–2 anchors) | Generous pure white space, flat visible dot-grid halftone on dark clothes, pure white light hair |
+| **Breather / Comedy / Distant** | Low detail & elastic deformation: wobbly/shaky ink on panic, simplified deadpan dot/`T T`/`> <` eyes or chibi-leaning faces, tiny handwritten asides | **Omit background completely** (pure white or simple dot backdrop) | 50–70% pure white/open space—never cram wood grain, chair legs, smooth gradients, or wrinkle noise |
+| **Background Crowds** | **Depth detail falloff**: midground = simpler eyes & lighter ink; far background = minimal-stroke or faceless silhouettes | Ultra-thin hairline or omitted | Minimal tone so foreground hero pops instantly |
 
 ---
 
-## 4. Human Manga Micro-Craft Signatures (Anti-Mechanical Look)
+## 5. Human Manga Micro-Craft Signatures (Anti-Mechanical Look)
 - **Non-linear wrist-flick ink**: lines taper to razor needle points and break slightly at hair/collar intersections instead of forming closed, mathematically smooth vector loops.
 - **Hard-cut 1-bit halftone sheets**: sweaters, blazers, and ribbons use flat, visible dot-grid screentone with sharp cut edges—zero smooth gradient shading on clothing or hair.
-- **Pure white or solid black (`beta`) hair**: light hair is left pure white with crisp black ink lines; dark hair is filled solid black with sharp hand-drawn white highlight streaks.
+- **Pure white or solid black (`beta`) hair & stippled dark knits**: light hair = pure white + crisp ink strands; dark hair = solid black + sharp white highlight streaks; dark knit scarves = solid black with tiny hand-stippled white dots.
+- **Comic motion cues (no digital blur)**: show waving hands or quick movement with crisp repeated hand-inked contours + 2–3 tiny curved motion arcs.
 - **Articulated joints & fabric tension**: bent elbows and tugging hands show 2–3 sharp converging V-folds on the inner crease, taut outer sleeves, and natural wrist-to-cuff gaps.
