@@ -1,40 +1,41 @@
 # Anime & Manga Art Direction Skill (Anti-AI-Look)
 
-Bộ **Agent Skill** chuẩn `SKILL.md` giúp AI khi viết prompt, tạo ảnh anime/manga hoặc dựng trang truyện tranh tránh các lỗi đặc trưng khiến tranh trông "giả tạo / rất AI" thay vì như họa sĩ thật vẽ.
+A standard `SKILL.md` **Agent Skill** that guides AI agents when writing image prompts, generating anime/manga art, or directing comic panels so the output avoids telltale "AI-generated" artifacts and reads like authentic hand-drawn work.
 
-## Giải quyết những lỗi nào?
+## What AI Tells Does It Fix?
 
-1. **Nét vẽ & bề mặt quá sạch / bóng nhựa:** Bổ sung biến thiên độ dày–mỏng nét mực (G-pen/maru-pen), giữ nét sống tự nhiên, loại bỏ hiệu ứng da/áo bóng loáng kiểu airbrush.
-2. **Lạm dụng chấm đen (screentone) & đổ bóng vô lý:** Dùng screentone có phân cấp sáng–tối rõ ràng, tránh mảng xám đục và khóa cố định 1 nguồn sáng.
-3. **Mắt vô hồn & chi tiết tan chảy:** Đồng bộ điểm sáng mắt (catchlight), hướng nhìn, biểu cảm theo tình huống, giản lược phụ kiện dễ lỗi.
-4. **Tranh tĩnh thay vì khung truyện:** Bắt buộc mỗi khung có hành động đang diễn ra (verb), góc máy rõ ràng, chừa khoảng trống cho thoại.
-5. **Trôi nhân vật & lệch bối cảnh giữa các khung:** Áp dụng **Scene Anchor Block** (khóa nhân vật, khóa phong cách, khóa sơ đồ phòng & tầm mắt).
+1. **Overly clean / plastic rendering:** Enforces variable G-pen/maru-pen line weight, organic hand-inked imperfections, and matte surfaces instead of uniform vector lines and airbrushed shine.
+2. **Mechanical black-dot screentones & broken lighting:** Uses screentone with intentional tonal hierarchy, eliminates muddy grey gradients, and locks a single directional light source.
+3. **Vacant eyes & melted micro-details:** Aligns eye catchlights with the light source, directs natural gaze and micro-expressions, and simplifies complex props prone to melting.
+4. **Static portraits instead of comic panels:** Requires every panel to depict an active moment (a verb), intentional camera framing, and negative space for lettering.
+5. **Character & room drift across panels:** Introduces a reusable **Scene Anchor Block** (Character Anchor, Style Anchor, and Floor Plan Anchor) to keep faces, outfits, room geometry, and eye level consistent across sequential panels.
 
-## Cấu trúc thư mục
+## Repository Structure
 
 ```text
 anime-manga-art-direction/
+├── LICENSE
 ├── README.md
 └── skills/
     └── anime-manga-art-direction/
         ├── SKILL.md
         └── references/
-            ├── prompt-modifiers.md   # Bộ từ khóa positive / negative chống "chất AI"
-            └── qa-checklist.md       # Checklist kiểm tra & sửa lỗi sau khi sinh ảnh
+            ├── prompt-modifiers.md   # Positive & negative prompt tokens to remove the AI look
+            └── qa-checklist.md       # Post-generation audit & targeted repair checklist
 ```
 
-## Cách cài đặt & sử dụng
+## Installation & Usage
 
-### 1. Cài từ GitHub
+### 1. Install from GitHub
 ```bash
 npx skills add Vumb-VibeCoder/anime-manga-art-direction
 ```
 
-### 2. Dùng trực tiếp trong dự án (Antigravity / Claude Code / Codex / Cursor)
-Copy thư mục `skills/anime-manga-art-direction` vào thư mục skills của dự án:
+### 2. Use directly in your project (Antigravity / Claude Code / Codex / Cursor)
+Copy `skills/anime-manga-art-direction` into your project's skills directory:
 - Antigravity: `.agents/skills/anime-manga-art-direction/`
 - Claude Code: `.claude/skills/anime-manga-art-direction/`
 
 ## License
 
-ASA License — xem chi tiết trong [LICENSE](./LICENSE).
+ASA License — see [LICENSE](./LICENSE) for details.
