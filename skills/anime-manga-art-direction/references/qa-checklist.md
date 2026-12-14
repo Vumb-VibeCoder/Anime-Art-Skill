@@ -14,8 +14,8 @@ Run this audit on every generated manga page or anime frame before accepting it.
 - [ ] **Detail matches emotional weight**: high detail is reserved for the hero/serious panel; minor, distant, or comedic panels are deliberately simplified (chibi/deadpan deformation, shaky panic lines, pure white backgrounds) creating strong tonal contrast across the page.
 - [ ] **Crowd & depth detail falloff**: only foreground lead characters have full facial/eye detail; midground and distant background people drop cleanly to simplified or minimal-stroke silhouettes.
 
-## C. Proportions, Joints, Committed Gaze & Details
-- [ ] **Natural, slightly off-perfect proportions**: body and face feel human, gestural, and subtly asymmetric rather than a mathematically perfect mannequin.
+## C. Organic Facial/Body Micro-Skew, Joints, Committed Gaze & Details
+- [ ] **Natural facial & body micro-skew (NOT mirror-symmetric)**: eyes, nose placement, mouth curve, jawline, shoulders, and limb proportions show subtle hand-drawn asymmetry and gestural skew rather than a mathematically mirrored anime oval or 3D-rigged mannequin.
 - [ ] **Natural elbow/wrist articulation & fabric tension**: bent arms and tugging hands show realistic converging V-folds at the inner elbow crease, taut outer sleeves, and natural wrist/hand posture—not stiff tubular arms or rigid mannequin hands.
 - [ ] **Committed gaze & alive expression (no wax stare)**: eyes look at a clear physical target matching the action (not staring blankly into empty mid-air), with natural facial micro-tension and aligned catchlights.
 - [ ] **Hands & limbs**: correct finger count, natural joint angles, objects actually gripped rather than fused into fingers.

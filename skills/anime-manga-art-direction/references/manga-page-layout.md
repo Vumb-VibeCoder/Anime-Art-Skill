@@ -77,4 +77,5 @@ Never use one generic oval for every line of dialogue:
 - **Hard-cut 1-bit halftone sheets**: sweaters, blazers, and ribbons use flat, visible dot-grid screentone with sharp cut edges—zero smooth gradient shading on clothing or hair.
 - **Pure white or solid black (`beta`) hair & stippled dark knits**: light hair = pure white + crisp ink strands; dark hair = solid black + sharp white highlight streaks; dark knit scarves = solid black with tiny hand-stippled white dots.
 - **Comic motion cues (no digital blur)**: show waving hands or quick movement with crisp repeated hand-inked contours + 2–3 tiny curved motion arcs.
+- **Organic facial & body micro-skew**: eyes, nose dash, mouth, jawline, and shoulder/limb proportions carry subtle hand-drawn skew and gestural asymmetry rather than mathematically mirrored 3D-rigged symmetry.
 - **Articulated joints & fabric tension**: bent elbows and tugging hands show 2–3 sharp converging V-folds on the inner crease, taut outer sleeves, and natural wrist-to-cuff gaps.

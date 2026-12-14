@@ -35,8 +35,9 @@ Real mangaka never render every panel or every person at 100% rigid realism:
 - **Crowd & Depth Detail Falloff**: render only the primary foreground character at full detail. Midground figures get simpler faces and lighter ink; far background people or distant reaction figures drop to **ultra-simplified minimal-stroke or faceless silhouettes**—never render distant crowd faces with full detailed anime eyes.
 - **Natural joint articulation & fabric tension**: whenever an arm bends at the elbow, reaches, or pulls fabric, show **2–3 converging V-shaped / Y-shaped tension folds** bunching at the inner elbow and armpit, taut outer fabric lines, relaxed wrist-to-cuff gaps, and organically splayed fingers—never stiff tubular arms.
 
-### 4. Imperfect Proportions, Committed Gaze & Micro-Details (Fix "Wax Face / Vacant / Melted")
-- **Keep body proportions slightly off-perfect**: avoid idealized, symmetrical, mannequin-like AI bodies. Favor subtle human quirks—slightly uneven shoulders, relaxed slouching, subtle facial asymmetry, and expressive gestural energy.
+### 4. Organic Facial & Body Micro-Skew, Committed Gaze & Micro-Details (Fix "Mirror-Symmetric / Wax Face")
+- **Embrace subtle hand-drawn skew in facial features (eyes, nose, mouth, jawline)**: real hand-drawn manga faces are never mathematically mirrored. Allow natural micro-asymmetry—slightly uneven eye sizes or subtle tilt following perspective, a slightly off-center nose dash/dot, a mouth pulled subtly higher on one side during a pout/smirk/flinch, and an organically imperfect jawline/cheek curve rather than a sterile symmetric oval.
+- **Keep body proportions slightly skewed and gestural**: avoid idealized, symmetrical, 3D-rigged mannequin bodies. Favor subtle human skew—uneven shoulder heights/widths, asymmetric neck-and-collarbone lean, slight gestural stretching or compression of limbs in motion, and relaxed slouched weight shifts over textbook anatomical perfection.
 - **Lock an explicit gaze vector & facial commitment**: never let a character stare blankly into mid-air. Always state the exact physical target of their eyes plus a concrete micro-expression (`slightly furrowed brow`, `trembling broken lip line`, `quiet warm smile`, `parted lips mid-sigh`).
 - **Keep catchlights consistent** with the single light source and **simplify tiny accessories** prone to melting.
 
