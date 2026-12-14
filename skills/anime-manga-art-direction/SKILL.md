@@ -13,9 +13,10 @@ AI image generators default to hyper-polished, symmetrical, static illustrations
 
 Apply these 5 rules on every generation:
 
-### 1. Linework & Surface Texture (Fix "Too Clean / Plastic")
+### 1. Linework, Stray Strokes & Surface Texture (Fix "Too Clean / Plastic")
 - **Demand variable line weight**: thick ink lines on shadow sides and foreground contours; thin, broken, or tapering lines on lit sides and background details.
-- **Keep organic human ink**: include subtle G-pen / maru-pen ink variation, occasional sketchy construction/motion marks, and natural paper grain.
+- **Keep deliberate stray & overshoot lines**: include subtle human pen overshoots at line intersections, loose sketching/construction marks, broken contour edges, and faint pencil underdrawing or stray ink flicks so the art feels hand-drawn rather than vector-sterile.
+- **Embrace controlled imperfection**: avoid hyper-polished, mathematically spotless finishes; slight wobble in long lines, uneven hatching spacing, and natural paper grain sell human craft.
 - **Ban plastic/airbrushed shine**: avoid glossy, hyper-reflective skin, hair, and fabric unless the material is explicitly wet, metallic, or latex. Prefer matte cel-shading or crisp black-and-white ink with clear light/dark shapes.
 
 ### 2. Shading, Screentones & Lighting (Fix "Mechanical Black Dots")
@@ -23,7 +24,8 @@ Apply these 5 rules on every generation:
 - **Never mix soft airbrushed grey gradients into crisp B&W manga** unless intentional; muddy grey blurs immediately betray AI.
 - **Lock one clear light source**: explicitly state light direction (e.g., `single directional sunlight from upper-left window`) so shadows, rim light, and eye catchlights agree across the entire panel.
 
-### 3. Eyes, Anatomy & Micro-Details (Fix "Vacant & Melted")
+### 3. Imperfect Proportions, Eyes & Micro-Details (Fix "Too Perfect / Vacant / Melted")
+- **Keep body proportions slightly off-perfect**: avoid idealized, symmetrical, mannequin-like AI bodies. Give characters subtle, believable human quirks—slightly uneven shoulders or posture, lanky or stocky limbs, slightly asymmetrical facial features, slouching weight distribution, or expressive gestural exaggeration that favors energy over textbook perfection.
 - **Intentional expression over symmetry**: describe *where* the character is looking and the micro-emotion (`eyes narrowed in suspicion, glancing sideways at the door`) rather than generic tags like `detailed eyes, masterpiece`.
 - **Keep catchlights consistent**: both eyes must share the same light direction and matching catchlight logic.
 - **Simplify small accessories**: avoid prompting complex filigree, intricate lace, tiny text, or crowded jewelry that melts into artifacts.
