@@ -1,0 +1,3 @@
+# Keep user-staged commercial manga reference scans local (avoid DMCA on public repos)
+skills/anime-manga-art-direction/assets/local-references/*
+!skills/anime-manga-art-direction/assets/local-references/.gitkeep

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="880" height="220" fill="#ffffff"/>
+  <text x="440" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#111">JAPANESE MANGA SPEECH BUBBLE SHAPE LANGUAGE</text>
+
+  <!-- 1. Normal Speech -->
+  <g transform="translate(30, 50)">
+    <ellipse cx="70" cy="62" rx="46" ry="54" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    <path d="M 55 112 L 45 130 L 68 115" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    <text x="70" y="60" text-anchor="middle" font-size="11" font-weight="600" fill="#111">Normal</text>
+    <text x="70" y="74" text-anchor="middle" font-size="11" fill="#111">dialogue</text>
+    <text x="70" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#333">1. Tall Vertical Oval</text>
+  </g>
+
+  <!-- 2. Shout / Shock -->
+  <g transform="translate(200, 50)">
+    <polygon points="70,8 92,26 126,18 112,50 136,72 110,88 122,118 88,104 70,126 52,104 18,118 30,88 4,72 28,50 14,18 48,26" fill="#fff" stroke="#111" stroke-width="2.4"/>
+    <text x="70" y="66" text-anchor="middle" font-size="14" font-weight="900" fill="#111">HUH!?!</text>
+    <text x="70" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#333">2. Jagged Shock Burst</text>
+  </g>
+
+  <!-- 3. Pause / Hesitation -->
+  <g transform="translate(375, 50)">
+    <ellipse cx="52" cy="40" rx="28" ry="32" fill="#fff" stroke="#111" stroke-width="1.5"/>
+    <ellipse cx="86" cy="92" rx="34" ry="34" fill="#fff" stroke="#111" stroke-width="1.5"/>
+    <circle cx="68" cy="64" r="10" fill="#fff"/>
+    <text x="52" y="44" text-anchor="middle" font-size="11" fill="#111">......</text>
+    <text x="86" y="96" text-anchor="middle" font-size="11" fill="#111">.........?</text>
+    <text x="70" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#333">3. Linked Pause Ovals</text>
+  </g>
+
+  <!-- 4. Narration Box -->
+  <g transform="translate(550, 50)">
+    <rect x="22" y="20" width="96" height="90" fill="#fff" stroke="#111" stroke-width="1.5"/>
+    <text x="70" y="58" text-anchor="middle" font-size="11" fill="#111">Internal</text>
+    <text x="70" y="74" text-anchor="middle" font-size="11" fill="#111">monologue</text>
+    <text x="70" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#333">4. Thin Narration Box</text>
+  </g>
+
+  <!-- 5. Handwritten Aside -->
+  <g transform="translate(720, 50)">
+    <text x="65" y="54" text-anchor="middle" font-size="12" font-style="italic" fill="#333">Again?</text>
+    <text x="65" y="82" text-anchor="middle" font-size="11" font-style="italic" fill="#333">Haaa...</text>
+    <text x="65" y="106" text-anchor="middle" font-size="11" font-style="italic" fill="#555">drip  fufu</text>
+    <text x="65" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#333">5. Borderless Aside</text>
+  </g>
+</svg>

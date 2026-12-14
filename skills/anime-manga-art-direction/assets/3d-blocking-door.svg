@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="880" height="260" fill="#ffffff"/>
+  <text x="440" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#111">3D SPATIAL BLOCKING, HANDEDNESS &amp; MECHANICAL DOOR PHYSICS</text>
+
+  <!-- Top-down Floor Plan -->
+  <g transform="translate(30, 50)">
+    <rect x="0" y="0" width="380" height="185" fill="#fafafa" stroke="#111" stroke-width="2"/>
+    <text x="190" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#111">TOP-DOWN FLOOR PLAN (LOCKED ACROSS ALL PANELS)</text>
+
+    <!-- Classroom interior -->
+    <rect x="20" y="34" width="230" height="135" fill="#fff" stroke="#444" stroke-width="2"/>
+    <text x="135" y="52" text-anchor="middle" font-size="10" fill="#666">INSIDE CLASSROOM</text>
+    <!-- Desks -->
+    <rect x="40" y="70" width="42" height="22" fill="#e8e8e8" stroke="#666"/>
+    <rect x="100" y="70" width="42" height="22" fill="#e8e8e8" stroke="#666"/>
+    <rect x="40" y="110" width="42" height="22" fill="#e8e8e8" stroke="#666"/>
+    <rect x="100" y="110" width="42" height="22" fill="#e8e8e8" stroke="#666"/>
+
+    <!-- Hallway -->
+    <rect x="250" y="34" width="110" height="135" fill="#f0f0f0" stroke="#444" stroke-width="1" stroke-dasharray="4,3"/>
+    <text x="305" y="52" text-anchor="middle" font-size="10" fill="#666">HALLWAY</text>
+
+    <!-- Sliding Door Track -->
+    <line x1="250" y1="75" x2="250" y2="155" stroke="#1e8449" stroke-width="6"/>
+    <text x="305" y="112" text-anchor="middle" font-size="9" font-weight="700" fill="#1e8449">FLAT SLIDING TRACK</text>
+    <text x="305" y="125" text-anchor="middle" font-size="9" fill="#1e8449">(Slides sideways ONLY)</text>
+
+    <!-- Character A inside -->
+    <circle cx="222" cy="115" r="14" fill="#111"/>
+    <text x="222" y="119" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">A</text>
+    <text x="200" y="148" text-anchor="middle" font-size="9" font-weight="700" fill="#111">Stays INSIDE</text>
+  </g>
+
+  <!-- Mechanical & Handedness Rules -->
+  <g transform="translate(440, 50)">
+    <rect x="0" y="0" width="410" height="185" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="205" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="#111">3 NON-NEGOTIABLE CONTINUITY LOCKS</text>
+
+    <text x="18" y="56" font-size="11" font-weight="700" fill="#1e8449">1. Boundary Lock (No Teleportation)</text>
+    <text x="18" y="73" font-size="10.5" fill="#333">Character A opens door from INSIDE → stays INSIDE in Panel 3.</text>
+
+    <text x="18" y="103" font-size="11" font-weight="700" fill="#1e8449">2. Handedness Lock (No Left/Right Swap)</text>
+    <text x="18" y="120" font-size="10.5" fill="#333">LEFT hand grips handle in Panel 1 → SAME LEFT hand in Panel 2 &amp; 3.</text>
+
+    <text x="18" y="150" font-size="11" font-weight="700" fill="#1e8449">3. Mechanical Track Lock (No Hinged Door Mutation)</text>
+    <text x="18" y="167" font-size="10.5" fill="#333">Door slides flat inside track; handle moves WITH the door panel.</text>
+  </g>
+</svg>

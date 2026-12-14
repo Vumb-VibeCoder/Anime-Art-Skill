@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="920" height="380" fill="#ffffff"/>
+  <text x="460" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#111">MANGA PAGE LAYOUT TEMPLATES (ANTI-AI-SLOP)</text>
+
+  <!-- BAD: AI Equal Stacked Boxes -->
+  <g transform="translate(20, 48)">
+    <text x="95" y="14" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">✗ AI DEFAULT: EQUAL BOXES</text>
+    <rect x="0" y="24" width="190" height="280" fill="#f8f8f8" stroke="#ccc" stroke-width="1"/>
+    <rect x="10" y="34" width="170" height="80" fill="#ddd" stroke="#999" stroke-width="2"/>
+    <text x="95" y="78" text-anchor="middle" font-size="10" fill="#555">100% Cluttered Box 1</text>
+    <rect x="10" y="124" width="170" height="80" fill="#ddd" stroke="#999" stroke-width="2"/>
+    <text x="95" y="168" text-anchor="middle" font-size="10" fill="#555">100% Cluttered Box 2</text>
+    <rect x="10" y="214" width="170" height="80" fill="#ddd" stroke="#999" stroke-width="2"/>
+    <text x="95" y="258" text-anchor="middle" font-size="10" fill="#555">100% Cluttered Box 3</text>
+  </g>
+
+  <!-- GOOD 1: Tonal Whiplash -->
+  <g transform="translate(245, 48)">
+    <text x="95" y="14" text-anchor="middle" font-size="12" font-weight="700" fill="#1e8449">✓ A: TONAL WHIPLASH</text>
+    <rect x="0" y="24" width="190" height="280" fill="#fff" stroke="#ccc" stroke-width="1"/>
+    <!-- Top wide breather -->
+    <rect x="10" y="34" width="170" height="62" fill="#f4f4f4" stroke="#111" stroke-width="2"/>
+    <text x="95" y="54" text-anchor="middle" font-size="9" fill="#555">Wide Open Space (60%)</text>
+    <text x="95" y="84" text-anchor="middle" font-size="9" font-weight="700" fill="#111">Tiny Chibi Figures</text>
+    <!-- Middle asymmetric comedy -->
+    <rect x="10" y="104" width="76" height="68" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="48" y="142" text-anchor="middle" font-size="9" fill="#111">Panic Chibi</text>
+    <rect x="94" y="104" width="86" height="68" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="137" y="142" text-anchor="middle" font-size="9" fill="#111">Comedic Beat</text>
+    <!-- Bottom sudden high-detail close-ups -->
+    <rect x="10" y="180" width="82" height="114" fill="#eaeaea" stroke="#111" stroke-width="2.5"/>
+    <text x="51" y="232" text-anchor="middle" font-size="9" font-weight="700" fill="#111">HIGH-DETAIL</text>
+    <text x="51" y="246" text-anchor="middle" font-size="9" fill="#333">Soft Close-Up</text>
+    <rect x="100" y="180" width="80" height="114" fill="#eaeaea" stroke="#111" stroke-width="2.5"/>
+    <text x="140" y="232" text-anchor="middle" font-size="9" font-weight="700" fill="#111">HIGH-DETAIL</text>
+    <text x="140" y="246" text-anchor="middle" font-size="9" fill="#333">Emotional Beat</text>
+  </g>
+
+  <!-- GOOD 2: Extreme Headroom Silence -->
+  <g transform="translate(470, 48)">
+    <text x="95" y="14" text-anchor="middle" font-size="12" font-weight="700" fill="#1e8449">✓ B: 65% HEADROOM SILENCE</text>
+    <rect x="0" y="24" width="190" height="280" fill="#fff" stroke="#ccc" stroke-width="1"/>
+    <!-- Top borderless cutout -->
+    <ellipse cx="95" cy="92" rx="68" ry="52" fill="#f7f7f7" stroke="#bbb" stroke-dasharray="4,3"/>
+    <text x="95" y="88" text-anchor="middle" font-size="10" font-weight="700" fill="#111">BORDERLESS HERO</text>
+    <text x="95" y="102" text-anchor="middle" font-size="9" fill="#555">Floating on Pure White</text>
+    <!-- Bottom 3 tall vertical silence panels -->
+    <rect x="10" y="160" width="52" height="134" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="36" y="195" text-anchor="middle" font-size="8" fill="#666">65% White</text>
+    <rect x="14" y="252" width="44" height="38" fill="#e5e5e5"/>
+    <text x="36" y="274" text-anchor="middle" font-size="8" fill="#111">Figures</text>
+
+    <rect x="69" y="160" width="52" height="134" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="95" y="195" text-anchor="middle" font-size="8" fill="#666">Narration</text>
+    <rect x="73" y="242" width="44" height="48" fill="#e5e5e5"/>
+    <text x="95" y="270" text-anchor="middle" font-size="8" fill="#111">Bust Shot</text>
+
+    <rect x="128" y="160" width="52" height="134" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="154" y="195" text-anchor="middle" font-size="8" fill="#666">65% White</text>
+    <rect x="132" y="252" width="44" height="38" fill="#e5e5e5"/>
+    <text x="154" y="274" text-anchor="middle" font-size="8" fill="#111">Figures</text>
+  </g>
+
+  <!-- GOOD 3: Hero + Insert + Split -->
+  <g transform="translate(695, 48)">
+    <text x="95" y="14" text-anchor="middle" font-size="12" font-weight="700" fill="#1e8449">✓ C: HERO + INSERT + SPLIT</text>
+    <rect x="0" y="24" width="190" height="280" fill="#fff" stroke="#ccc" stroke-width="1"/>
+    <!-- Hero top -->
+    <rect x="10" y="34" width="170" height="122" fill="#ececec" stroke="#111" stroke-width="2.5"/>
+    <text x="95" y="90" text-anchor="middle" font-size="10" font-weight="700" fill="#111">DOMINANT HERO (~45%)</text>
+    <text x="95" y="105" text-anchor="middle" font-size="9" fill="#444">Clipped Inside Crisp Border</text>
+    <!-- Small breather/insert -->
+    <rect x="10" y="164" width="84" height="46" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="52" y="191" text-anchor="middle" font-size="9" fill="#111">Small Breather</text>
+    <!-- Bottom left shock -->
+    <rect x="10" y="218" width="84" height="76" fill="#f2f2f2" stroke="#111" stroke-width="2"/>
+    <text x="52" y="258" text-anchor="middle" font-size="9" fill="#111">Shock Reaction</text>
+    <!-- Right tall reaction -->
+    <rect x="102" y="164" width="78" height="130" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="141" y="224" text-anchor="middle" font-size="9" fill="#111">Pure White</text>
+    <text x="141" y="238" text-anchor="middle" font-size="9" fill="#111">2-Shot Beat</text>
+    <!-- Border-breaking SFX -->
+    <text x="148" y="160" font-size="14" font-weight="900" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke">FWIP!</text>
+  </g>
+</svg>
